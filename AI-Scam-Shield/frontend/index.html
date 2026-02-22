@@ -1,0 +1,68 @@
+=<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Scam Shield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🛡 AI Scam Shield</h1>
+    <h2>AI Voice Deepfake Detection System</h2>
+
+    <!-- File Upload -->
+    <div class="upload-section">
+        <input type="file" id="audioFile" accept="audio/*">
+        <button onclick="uploadAudio()">Analyze File</button>
+    </div>
+
+    <!-- Microphone -->
+    <div class="mic-section">
+        <button id="startBtn">🎙 Start Recording</button>
+        <button id="stopBtn" disabled>⏹ Stop</button>
+    </div>
+
+    <!-- Loading -->
+    <div id="loading" class="loading" style="display:none;">
+        🔍 Analyzing Audio...
+    </div>
+
+    <!-- Result Box -->
+    <div id="resultBox" class="result-box" style="display:none;">
+        <h3 id="resultText"></h3>
+        <p id="confidenceText"></p>
+
+        <div class="meter-container">
+            <div class="meter">
+                <div id="meter-fill"></div>
+            </div>
+            <p id="riskText">Confidence Level: 0%</p>
+        </div>
+
+        <p id="explanation"></p>
+    </div>
+
+    <!-- Threat History Log -->
+    <div class="history-section">
+        <h3>📊 Threat History Log</h3>
+        <table id="historyTable">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>File Name</th>
+                    <th>Confidence %</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
